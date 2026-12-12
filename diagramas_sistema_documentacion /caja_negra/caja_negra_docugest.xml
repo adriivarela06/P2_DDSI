@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron">
+  <diagram name="Caja negra" id="cn">
+    <mxGraphModel dx="1788" dy="1202" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1540" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#1a1a1a;strokeColor=#000000;fontColor=#ffffff;fontSize=24;fontStyle=1;" value="Sistema de&lt;br&gt;Documentación" vertex="1">
+          <mxGeometry height="700" width="260" x="640" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;" value="Administración" vertex="1">
+          <mxGeometry height="70" width="190" x="40" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" edge="1" parent="1" source="c3" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;strokeWidth=1.2;fontSize=11;labelBackgroundColor=none;align=center;exitX=1;exitY=0.2714;exitDx=0;exitDy=0;entryX=0;entryY=0.2200;entryDx=0;entryDy=0;" target="sys" value="Datos y documentos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-13.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c5" edge="1" parent="1" source="sys" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;strokeWidth=1.2;fontSize=11;labelBackgroundColor=none;align=center;exitX=0;exitY=0.2657;exitDx=0;exitDy=0;entryX=1;entryY=0.7286;entryDx=0;entryDy=0;" target="c3" value="Datos de empleados&lt;br&gt;Resultados de búsqueda">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;" value="Sistema de Personal" vertex="1">
+          <mxGeometry height="70" width="190" x="40" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" edge="1" parent="1" source="c6" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;strokeWidth=1.2;fontSize=11;labelBackgroundColor=none;align=center;exitX=1;exitY=0.5000;exitDx=0;exitDy=0;entryX=0;entryY=0.8143;entryDx=0;entryDy=0;" target="sys" value="Datos de empleados">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-13.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;" value="Usuario" vertex="1">
+          <mxGeometry height="70" width="190" x="1310" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" edge="1" parent="1" source="c8" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;strokeWidth=1.2;fontSize=11;labelBackgroundColor=none;align=center;exitX=0;exitY=0.2714;exitDx=0;exitDy=0;entryX=1;entryY=0.5057;entryDx=0;entryDy=0;" target="sys" value="Peticiones">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-13.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c10" edge="1" parent="1" source="sys" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;strokeWidth=1.2;fontSize=11;labelBackgroundColor=none;align=center;exitX=1;exitY=0.5514;exitDx=0;exitDy=0;entryX=0;entryY=0.7286;entryDx=0;entryDy=0;" target="c8" value="Documentos">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="13.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c11" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;&lt;font style=&quot;font-size:22px&quot;&gt;Diagrama de caja negra – Sistema de Documentación&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="800" x="370" y="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

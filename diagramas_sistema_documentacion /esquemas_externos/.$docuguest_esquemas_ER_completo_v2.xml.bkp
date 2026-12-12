@@ -211,35 +211,15 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="N1 · EE Almacén A1 Documentos" id="EE_A1">
-    <mxGraphModel dx="1645" dy="806" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="900" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="EE_A1_1" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;size=70;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="340" width="660" x="763" y="280" as="geometry" />
-        </mxCell>
-        <mxCell id="EE_A1_2" parent="1" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=10;fontSize=14;" value="&lt;b&gt;A1&lt;/b&gt;&amp;nbsp;&amp;nbsp;Documentos" vertex="1">
-          <mxGeometry height="46" width="210" x="478" y="427" as="geometry" />
-        </mxCell>
-        <mxCell id="EE_A1_3" edge="1" parent="1" source="EE_A1_2" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="EE_A1_1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="EE_A1_5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="Documento" vertex="1">
-          <mxGeometry height="98" width="210" x="993" y="401" as="geometry" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram name="N1 · EE Almacén A2 Personal" id="EE_A2">
-    <mxGraphModel dx="1645" dy="806" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="420" math="0" shadow="0">
+  <diagram name="N1 · EE Almacén A1 Personal" id="EE_A2">
+    <mxGraphModel dx="1788" dy="1202" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="420" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="EE_A2_1" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;size=70;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
           <mxGeometry height="340" width="760" x="300" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="EE_A2_2" parent="1" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=10;fontSize=14;" value="&lt;b&gt;A2&lt;/b&gt;&amp;nbsp; Empleados" vertex="1">
+        <mxCell id="EE_A2_2" parent="1" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=10;fontSize=14;" value="&lt;b&gt;A1&lt;/b&gt;&amp;nbsp; Empleados" vertex="1">
           <mxGeometry height="46" width="210" x="45" y="187" as="geometry" />
         </mxCell>
         <mxCell id="EE_A2_3" edge="1" parent="1" source="EE_A2_2" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="EE_A2_1">
@@ -251,12 +231,52 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="ER0 · Global Nivel 1" id="Esquema_Global_N1">
-    <mxGraphModel dx="1414" dy="764" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+  <diagram name="N1 · EE Almacén A2 Documentos" id="EE_A1">
+    <mxGraphModel dx="1038" dy="1002" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="900" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="EC_Emp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Personal" vertex="1">
+        <mxCell id="EE_A1_1" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;size=70;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="340" width="660" x="763" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="EE_A1_2" parent="1" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;spacingLeft=10;fontSize=14;" value="&lt;b&gt;A2&lt;/b&gt;&amp;nbsp; Documentos" vertex="1">
+          <mxGeometry height="46" width="210" x="478" y="427" as="geometry" />
+        </mxCell>
+        <mxCell id="EE_A1_3" edge="1" parent="1" source="EE_A1_2" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="EE_A1_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EE_A1_5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="Documento" vertex="1">
+          <mxGeometry height="98" width="210" x="993" y="401" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="N2 · EE 1.1 Gestionar empleados" id="N2_EE_P11">
+    <mxGraphModel dx="1420" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="420" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="N2_EE_P11_hex" value="" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;size=70;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="300" y="40" width="760" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="N2_EE_P11_left" value="&lt;font color=&quot;#2d6a2d&quot; style=&quot;font-size:12px&quot;&gt;1.1&lt;/font&gt;&lt;br&gt;Gestionar&lt;br&gt;empleados" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="152" width="220" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="N2_EE_P11_conn" value="" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;" edge="1" parent="1" source="N2_EE_P11_left" target="N2_EE_P11_hex">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N2_EE_P11_n0" value="Empleado" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="595" y="182" width="170" height="56" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="ER0 · Global Nivel 1" id="Esquema_Global_N1">
+    <mxGraphModel dx="1246" dy="1202" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EC_Emp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Empleados" vertex="1">
           <mxGeometry height="60" width="170" x="100" y="370" as="geometry" />
         </mxCell>
         <mxCell id="EC_Doc" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fillColor=#d5e8d4;strokeColor=#82b366;" value="Documento" vertex="1">
@@ -340,42 +360,22 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram name="N2 · EE 1.1 Gestionar empleados" id="N2_EE_P11">
-    <mxGraphModel dx="1420" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="420" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="N2_EE_P11_hex" value="" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;size=70;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="300" y="40" width="760" height="340" as="geometry" />
-        </mxCell>
-        <mxCell id="N2_EE_P11_left" value="&lt;font color=&quot;#2d6a2d&quot; style=&quot;font-size:12px&quot;&gt;1.1&lt;/font&gt;&lt;br&gt;Gestionar&lt;br&gt;empleados" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="40" y="152" width="220" height="116" as="geometry" />
-        </mxCell>
-        <mxCell id="N2_EE_P11_conn" value="" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;" edge="1" parent="1" source="N2_EE_P11_left" target="N2_EE_P11_hex">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="N2_EE_P11_n0" value="Empleado" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="595" y="182" width="170" height="56" as="geometry" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
   <diagram name="N2 · EE 1.2 Validar acceso" id="N2_EE_P12">
-    <mxGraphModel dx="1420" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="420" math="0" shadow="0">
+    <mxGraphModel dx="1246" dy="1202" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="420" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="N2_EE_P12_hex" value="" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;size=70;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="300" y="40" width="760" height="340" as="geometry" />
+        <mxCell id="N2_EE_P12_hex" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;size=70;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="340" width="760" x="300" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="N2_EE_P12_left" value="&lt;font color=&quot;#2d6a2d&quot; style=&quot;font-size:12px&quot;&gt;1.2&lt;/font&gt;&lt;br&gt;Validar acceso&lt;br&gt;de usuarios" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=14;" vertex="1" parent="1">
-          <mxGeometry x="40" y="152" width="220" height="116" as="geometry" />
+        <mxCell id="N2_EE_P12_left" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=14;" value="&lt;font color=&quot;#2d6a2d&quot; style=&quot;font-size:12px&quot;&gt;1.2&lt;/font&gt;&lt;br&gt;Validar acceso&lt;br&gt;de usuarios" vertex="1">
+          <mxGeometry height="116" width="220" x="40" y="152" as="geometry" />
         </mxCell>
-        <mxCell id="N2_EE_P12_conn" value="" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;" edge="1" parent="1" source="N2_EE_P12_left" target="N2_EE_P12_hex">
+        <mxCell id="N2_EE_P12_conn" edge="1" parent="1" source="N2_EE_P12_left" style="endArrow=none;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#000000;" target="N2_EE_P12_hex" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="N2_EE_P12_n0" value="Empleado" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
-          <mxGeometry x="595" y="182" width="170" height="56" as="geometry" />
+        <mxCell id="N2_EE_P12_n0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;fillColor=#ffffff;strokeColor=#000000;" value="Empleado" vertex="1">
+          <mxGeometry height="56" width="170" x="595" y="182" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
